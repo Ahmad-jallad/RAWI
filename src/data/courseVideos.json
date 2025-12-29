@@ -1,0 +1,137 @@
+{
+  "1": {
+    "lessons": [
+      {
+        "id": "1-1",
+        "title": "What is Blockchain?",
+        "duration": "8 min",
+        "thumb": "/assets/thumbs/blockchain-1.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Understand distributed ledgers and why they matter."
+      },
+      {
+        "id": "1-2",
+        "title": "Blocks & Hashes",
+        "duration": "12 min",
+        "thumb": "/assets/thumbs/blockchain-2.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "How blocks link together and how hashing works."
+      },
+      {
+        "id": "1-3",
+        "title": "Consensus Basics",
+        "duration": "10 min",
+        "thumb": "/assets/thumbs/blockchain-3.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "What is consensus and why it’s needed."
+      }
+    ],
+    "quiz": {
+      "title": "Quick: Test Your Knowledge",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "A blockchain is a distributed ______?",
+          "options": ["Ledger", "Database on one server"],
+          "answerIndex": 0
+        },
+        {
+          "id": "q2",
+          "text": "A block contains which one?",
+          "options": ["A hash of previous block", "A random number only"],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  "2": {
+    "lessons": [
+      {
+        "id": "2-1",
+        "title": "AI for Beginners",
+        "duration": "9 min",
+        "thumb": "/assets/thumbs/ai-1.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Overview of AI fields and use-cases."
+      },
+      {
+        "id": "2-2",
+        "title": "Supervised vs Unsupervised",
+        "duration": "11 min",
+        "thumb": "/assets/thumbs/ai-2.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Common learning paradigms explained."
+      },
+      {
+        "id": "2-3",
+        "title": "Neural Networks Basics",
+        "duration": "13 min",
+        "thumb": "/assets/thumbs/ai-3.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Neurons, layers and activation functions."
+      }
+    ],
+    "quiz": {
+      "title": "Quick: Test Your Knowledge",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "Supervised learning uses ______?",
+          "options": ["Labeled data", "No data"],
+          "answerIndex": 0
+        },
+        {
+          "id": "q2",
+          "text": "Neural networks are made of ______?",
+          "options": ["Neurons & layers", "Tables & rows"],
+          "answerIndex": 0
+        }
+      ]
+    }
+  },
+  "3": {
+    "lessons": [
+      {
+        "id": "3-1",
+        "title": "Cybersecurity Fundamentals",
+        "duration": "10 min",
+        "thumb": "/assets/thumbs/cyber-1.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Protecting systems and data."
+      },
+      {
+        "id": "3-2",
+        "title": "Threats & Vulnerabilities",
+        "duration": "12 min",
+        "thumb": "/assets/thumbs/cyber-2.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Common attacker strategies."
+      },
+      {
+        "id": "3-3",
+        "title": "Best Practices",
+        "duration": "9 min",
+        "thumb": "/assets/thumbs/cyber-3.jpg",
+        "src": "/assets/sample.mp4",
+        "summary": "Passwords, MFA, and patching."
+      }
+    ],
+    "quiz": {
+      "title": "Quick: Test Your Knowledge",
+      "questions": [
+        {
+          "id": "q1",
+          "text": "MFA stands for ______?",
+          "options": ["Multi-Factor Authentication", "Many File Access"],
+          "answerIndex": 0
+        },
+        {
+          "id": "q2",
+          "text": "A vulnerability is ______?",
+          "options": ["A weakness exploitable by threats", "A strong password"],
+          "answerIndex": 0
+        }
+      ]
+    }
+  }
+}

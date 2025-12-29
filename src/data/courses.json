@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Blockchain Basics",
+    "description": "Discover the fundamentals of blockchain technology and its applications.",
+    "image": "/assets/blockchain.jpeg",
+     "category": "Technology",
+    "rating": 4.7,
+    "reviews": 1200
+  },
+  {
+    "id": 2,
+    "title": "Artificial Intelligence",
+    "description": "Explore AI technologies and their transformative impact on industries.",
+    "image": "/assets/ai.jpeg",
+    "category": "Technology",
+    "rating": 4.6,
+    "reviews": 980
+  },
+  {
+    "id": 3,
+    "title": "Cybersecurity Essentials",
+    "description": "Learn how to protect digital assets with top cybersecurity practices.",
+    "image": "/assets/cyber.jpeg",
+     "category": "Security",
+    "rating": 4.5,
+    "reviews": 1000
+  }
+]
